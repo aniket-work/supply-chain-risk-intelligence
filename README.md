@@ -1,69 +1,55 @@
-# 🦅 Strategic Intelligence Swarm: Autonomous Market Intelligence with LangGraph
+# Autonomous Supply Chain Risk Intelligence System
 
-[![Python Version](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/downloads/)
-[![LangGraph](https://img.shields.io/badge/LangGraph-0.2%2B-orange)](https://github.com/langchain-ai/langgraph)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+![Title](https://raw.githubusercontent.com/aniket-work/supply-chain-risk-intelligence/main/images/title_diagram.png)
 
-> [!NOTE]
-> This is an experimental PoC (Proof of Concept) exploring the capabilities of multi-agent swarm systems for enterprise strategic planning.
+## Overview
 
-## 🚀 Overview
+This repository demonstrates a **Multi-Agent Supply Chain Risk Intelligence System** built using **LangGraph**. The system automates the traditionally manual process of monitoring global signals, assessing logistics impacts, and calculating inventory risks to provide executive-level strategic recommendations.
 
-The **Strategic Intelligence Swarm** is a multi-agent system designed to automate market monitoring, competitive analysis, and strategic decision support. Built on **LangGraph**, it coordinates a "swarm" of specialized AI agents that work collaboratively to transform raw market data into actionable executive recommendations.
+## System Architecture
 
-### 🏗 Architecture
+![Architecture](https://raw.githubusercontent.com/aniket-work/supply-chain-risk-intelligence/main/images/architecture_diagram.png)
 
-![Architecture Overview](https://raw.githubusercontent.com/aniket-work/strategic-intelligence-swarm/main/images/architecture_overview_diagram.png)
+The system utilizes a directed graph orchestration pattern:
+1.  **Market Analyst Agent**: Monitors geopolitical and economic volatility.
+2.  **Logistics Coordinator Agent**: Translates market risks into transit delays and lead-time impacts.
+3.  **Inventory Strategist Agent**: Evaluates stock-out probabilities based on current safety stocks and logistics projections.
+4.  **Executive Orchestrator Agent**: Synthesizes all inputs into actionable risk reports.
 
-## 🛠 Features
+## Key Features
 
-- **Autonomous Market Monitoring**: Specialized agents track trends and sentiment in real-time.
-- **Competitive Intelligence**: Automated analysis of competitor moves and market shifts.
-- **Strategic Synthesis**: High-level reasoning to generate board-ready recommendations.
-- **Stateful Orchestration**: Robust state management using LangGraph for complex iterative workflows.
+1.  **Autonomous State Management**: Precise state control using LangGraph's `TypedDict`.
+2.  **Strategic Reasoning**: Moves beyond simple RAG to multi-step, multi-agent reasoning.
+3.  **Real-world Applicability**: Solves a trillion-dollar business problem (Supply Chain Resilience).
 
-## 📦 Project Structure
+## Getting Started
 
-![Project Structure](https://raw.githubusercontent.com/aniket-work/strategic-intelligence-swarm/main/images/project_structure_viz_diagram.png)
+### Prerequisites
 
-```text
-├── main.py                 # Entry point for the swarm
-├── requirements.txt        # Project dependencies
-├── src/
-│   ├── agents.py           # Agent definitions and prompts
-│   ├── graph.py            # LangGraph workflow definition
-│   ├── state.py            # AgentState TypedDict definition
-│   └── tools.py            # Mock/Real tool implementations
-└── images/                 # Architecture and workflow diagrams
-```
+*   Python 3.10+
+*   `langgraph`
+*   `langchain-openai` (or your preferred LLM provider)
 
-## 🚦 Getting Started
-
-### 1. Clone the Repository
+### Installation
 
 ```bash
-git clone https://github.com/aniket-work/strategic-intelligence-swarm.git
-cd strategic-intelligence-swarm
-```
-
-### 2. Install Dependencies
-
-```bash
+git clone https://github.com/aniket-work/supply-chain-risk-intelligence.git
+cd supply-chain-risk-intelligence
 pip install -r requirements.txt
 ```
 
-### 3. Run the Swarm
+### Usage
 
-```bash
+```python
 python main.py
 ```
 
-## 🔄 Workflow Interaction
+## Performance & Design
 
-![Agent Communication](https://raw.githubusercontent.com/aniket-work/strategic-intelligence-swarm/main/images/agent_communication_diagram.png)
+![Flow](https://raw.githubusercontent.com/aniket-work/supply-chain-risk-intelligence/main/images/flow_diagram.png)
 
-## ⚖️ Disclaimer
+The system flow ensures that each agent builds upon the verified context of the previous agent, eliminating "hallucination loops" common in unstructured agent swarms.
 
-The views and opinions expressed here are solely my own and do not represent the views, positions, or opinions of my employer or any organization I am affiliated with. The content is based on my personal experience and experimentation and may be incomplete or incorrect.
+## License
 
-*Tags: ai, langgraph, multiagent, enterprise-intelligence*
+MIT
